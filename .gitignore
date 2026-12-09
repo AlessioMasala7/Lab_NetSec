@@ -1,0 +1,66 @@
+# --- segreti e dati sensibili (mai caricare) ---
+*.key
+flag.txt
+recovered-login.txt
+lab 1/step 5/tor-data/hidden_service/
+
+# --- tool di terzi scaricati ---
+lab 1/step 5/tor/
+hashcat-8.0.0/
+
+# --- virtualenv e cache Python ---
+.venv*/
+venv*/
+__pycache__/
+*.pyc
+
+# --- IDE ---
+.idea/
+.vscode/
+
+# --- artefatti generati (pcap, hash, output) ---
+*.pcap
+*.pcapng
+*.hc22000
+*.csv
+*.tsv
+*.log
+
+# --- runner output ---
+flags.txt
+onion_address.txt
+
+# --- artefatti con flag/passphrase (no flag sharing) ---
+recovered.txt
+recovered-login.txt
+decrypted-post.txt
+hashcat-8.0.0.7z
+pdf_markdowns/
+~$*.docx
+
+# --- script esplorativi non necessari alla consegna (restano solo in locale) ---
+lab 2/step 1/cluster_pcs.py
+lab 2/step 1/pcap_overview.py
+lab 2/step 1/raw_syn.py
+lab 2/step 1/trace_anchor_family.py
+lab 2/step 1/ts_clusters.py
+lab 2/step 2/make_clienthellos.py
+lab 3/step 1/make_acme_hashes.py
+lab 3/step 1/verify_keys.py
+run_all_labs.py
+backup/
+
+# --- note personali / materiali corso (non codice) ---
+Analyze NAT Traffic for Admin PC.md
+Domande Network.odt
+NS - *.pdf
+report_template.docx
+sito lab.url
+smart_lock_listener.py
+
+# --- file MCP/config locali ---
+.mcp.json
+
+file da caricare/
+tor-data/
+torrc
