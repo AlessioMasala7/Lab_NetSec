@@ -1,0 +1,9 @@
+DataDirectory "C:\\Users\\alema.000\\Desktop\\UNI\\Anno 1\\Networks security\\lab 1\\step 5\\tor-data\\data"
+SocksPort 0
+Log notice stdout
+GeoIPFile "C:\\Users\\alema.000\\Downloads\\tor-expert-bundle-windows-x86_64-16.0a14\\data\\geoip"
+GeoIPv6File "C:\\Users\\alema.000\\Downloads\\tor-expert-bundle-windows-x86_64-16.0a14\\data\\geoip6"
+
+HiddenServiceDir "C:\\Users\\alema.000\\Desktop\\UNI\\Anno 1\\Networks security\\lab 1\\step 5\\tor-data\\hidden_service"
+HiddenServiceVersion 3
+HiddenServicePort 80 127.0.0.1:8081
